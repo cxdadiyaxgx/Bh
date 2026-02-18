@@ -37,7 +37,7 @@ global.BOT_INSTANCES = [];
 global.isNoprefixActive = true; 
 
 // লোডার কল করা
-require('./BADOL/loader')(commandsPath, eventsPath);
+require('./HiMu/loader')(commandsPath, eventsPath);
 
 global.reloadConfig = function() {
     try {
